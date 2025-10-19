@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones Web</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to right, #f7f7f7, #e3f2fd);
+            font-family: 'Segoe UI', sans-serif;
+        }
+        header h1 {
+            text-align: center;
+            margin: 40px 0 20px;
+            color: #0d47a1;
+            font-weight: bold;
+        }
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .frontend {
+            border-left: 6px solid #ff6347;
+        }
+        .backend {
+            border-left: 6px solid #4682b4;
+        }
+        .fullstack {
+            border-left: 6px solid #6a5acd;
+        }
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        footer a {
+            color: #f8f9fa;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar elegante -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Aplicaciones Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Aplicaciones Web</a></li>
+                    <li class="nav-item"><a class="nav-link" href="framework.html">Frameworks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menú Principal</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido -->
+    <div class="container my-5">
+        <header>
+            <h1>Aplicaciones Web</h1>
+        </header>
+
+        <main class="mt-4">
+            <!-- FRONTEND -->
+            <div class="card mb-4 frontend">
+                <div class="card-body">
+                    <h2 class="card-title text-danger">Frontend</h2>
+                    <p class="card-text">El frontend es la parte del desarrollo web que se ocupa de la interfaz del usuario y todo lo que interactúa directamente con él. Su objetivo principal es proporcionar una experiencia de usuario atractiva, accesible y eficiente.</p>
+                    <h5 class="mt-3">Tecnologías Frontend</h5>
+                    <ul>
+                        <li><strong>HTML:</strong> Define la estructura de la página con encabezados, párrafos, enlaces, imágenes, tablas, entre otros elementos.</li>
+                        <li><strong>CSS:</strong> Controla la presentación visual (colores, fuentes, márgenes, alineaciones, etc.).</li>
+                        <li><strong>JavaScript:</strong> Añade interactividad, permitiendo que las páginas respondan a acciones del usuario.</li>
+                    </ul>
+                    <p>Actualmente, el frontend evoluciona con librerías y frameworks como <strong>React</strong>, <strong>Angular</strong> y <strong>Vue.js</strong>.</p>
+                </div>
+            </div>
+
+            <!-- BACKEND -->
+            <div class="card mb-4 backend">
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Backend</h2>
+                    <p class="card-text">El backend se encarga del lado del servidor, manejando la lógica de negocio, el acceso a bases de datos, la autenticación de usuarios y la comunicación con otros sistemas.</p>
+                    <h5 class="mt-3">Tecnologías Backend</h5>
+                    <ul>
+                        <li><strong>Base de datos:</strong> MySQL, PostgreSQL, MongoDB, SQLite.</li>
+                        <li><strong>Servidor Web:</strong> Apache, Nginx, Microsoft IIS.</li>
+                        <li><strong>Lenguajes de programación:</strong> PHP, Python, Java, Ruby, Node.js.</li>
+                    </ul>
+                    <p>También incluye el uso de <strong>APIs</strong> para la comunicación entre sistemas o servicios.</p>
+                </div>
+            </div>
+
+            <!-- FULLSTACK -->
+            <div class="card mb-4 fullstack">
+                <div class="card-body">
+                    <h2 class="card-title text-secondary">FullStack</h2>
+                    <p>El término <strong>FullStack</strong> se refiere a un desarrollador con habilidades tanto en frontend como en backend, capaz de construir una aplicación web completa.</p>
+                    <p>Un desarrollador FullStack tiene mayor flexibilidad para crear soluciones integrales. Frameworks populares incluyen:</p>
+                    <ul>
+                        <li><strong>MERN:</strong> MongoDB, Express.js, React, Node.js</li>
+                        <li><strong>MEAN:</strong> MongoDB, Express.js, Angular, Node.js</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">© 2025 Proyecto de Programación | Erick Cuzco</p>
+            <div>
+                <a href="index.html">Inicio</a> |
+                <a href="framework.html">Frameworks</a> |
+                <a href="creditos.html">Créditos</a> |
+                <a href="menu.html">Menú Principal</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y dependencias -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

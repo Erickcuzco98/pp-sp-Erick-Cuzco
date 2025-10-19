@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frameworks</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .container-custom {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .framework-section {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Menú de navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="menu.html">Mi Parcial II</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="aplicaciones_web.html">Aplicaciones Web</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="framework.html">Frameworks</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="creditos.html">Créditos</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Contenido principal -->
+<div class="container mt-5 container-custom">
+    <h1 class="text-center">Frameworks</h1>
+
+    <div class="framework-section">
+        <h2>¿Qué es un Framework?</h2>
+        <p class="lead">Un framework es un entorno de desarrollo que proporciona una estructura predefinida para el desarrollo de software. Los frameworks permiten a los desarrolladores trabajar más rápidamente, ya que ofrecen soluciones reutilizables y patrones comunes para tareas complejas, lo que acelera el proceso de creación de aplicaciones.</p>
+    </div>
+
+    <div class="framework-section">
+        <h3>Ventajas de usar Frameworks</h3>
+        <ul class="list-group">
+            <li class="list-group-item">Ahorro de tiempo: Los frameworks ofrecen componentes y funcionalidades reutilizables que reducen el tiempo de desarrollo.</li>
+            <li class="list-group-item">Estandarización: Permiten a los equipos seguir patrones comunes y mejoran la mantenibilidad del código.</li>
+            <li class="list-group-item">Seguridad: Muchos frameworks vienen con soluciones integradas para mejorar la seguridad, como protección contra ataques comunes (CSRF, XSS, SQL Injection).</li>
+            <li class="list-group-item">Escalabilidad: Los frameworks suelen estar diseñados para manejar aplicaciones de gran escala.</li>
+        </ul>
+    </div>
+
+    <div class="framework-section">
+        <h3>Desventajas de usar Frameworks</h3>
+        <ul class="list-group">
+            <li class="list-group-item">Curva de aprendizaje: Algunos frameworks pueden tener una curva de aprendizaje pronunciada debido a su complejidad.</li>
+            <li class="list-group-item">Limitaciones: Los frameworks pueden imponer restricciones sobre cómo debe estructurarse una aplicación, lo que puede ser frustrante para algunos desarrolladores.</li>
+            <li class="list-group-item">Dependencias: Si el framework no se actualiza o es abandonado por la comunidad, podría volverse obsoleto.</li>
+        </ul>
+    </div>
+
+    <div class="framework-section">
+        <h3>Frameworks Frontend más usados</h3>
+        <p class="lead">Los frameworks frontend se centran en el desarrollo de la parte visual de las aplicaciones, proporcionando herramientas para la creación de interfaces interactivas y responsivas.</p>
+        <ul class="list-group">
+            <li class="list-group-item"><strong>React</strong>: Desarrollado por Facebook, es una de las bibliotecas más populares para crear interfaces de usuario.</li>
+            <li class="list-group-item"><strong>Vue.js</strong>: Es un framework progresivo que facilita la integración con proyectos existentes.</li>
+            <li class="list-group-item"><strong>Angular</strong>: Desarrollado por Google, es un framework completo para construir aplicaciones web de una sola página (SPA).</li>
+        </ul>
+    </div>
+
+    <div class="framework-section">
+        <h3>Frameworks Backend más usados</h3>
+        <p class="lead">Los frameworks backend se utilizan para gestionar la lógica del servidor, las bases de datos y las APIs, proporcionando herramientas para manejar el procesamiento en el lado del servidor.</p>
+        <ul class="list-group">
+            <li class="list-group-item"><strong>Node.js (Express)</strong>: Permite construir aplicaciones rápidas y escalables con JavaScript en el lado del servidor.</li>
+            <li class="list-group-item"><strong>Django</strong>: Un framework de Python que facilita el desarrollo rápido y fomenta prácticas de desarrollo limpias y eficientes.</li>
+            <li class="list-group-item"><strong>Laravel</strong>: Un framework PHP conocido por su sintaxis elegante y su enfoque en la simplicidad.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Bootstrap JS y dependencias Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

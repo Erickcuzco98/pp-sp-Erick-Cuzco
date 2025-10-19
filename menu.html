@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú de Navegación - Parcial II</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS (Animaciones) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #dbeafe, #f8fafc);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      background: #0d6efd !important;
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .navbar-nav .nav-link {
+      color: #f8f9fa !important;
+      margin-right: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #ffe082 !important;
+    }
+
+    /* Contenedor principal */
+    .hero {
+      text-align: center;
+      padding: 100px 20px 70px;
+      background: linear-gradient(135deg, #0d6efd 20%, #6610f2 90%);
+      color: white;
+      border-radius: 0 0 100px 100px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e0e0e0;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Tarjetas de contenido */
+    .card-section {
+      margin-top: 60px;
+      margin-bottom: 60px;
+    }
+
+    .info-card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .info-card .card-body {
+      padding: 30px;
+    }
+
+    .info-card h5 {
+      color: #0d6efd;
+      font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #212529;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+    }
+
+    footer a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Parcial II</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="aplicaciones_web.html">Aplicaciones Web</a></li>
+          <li class="nav-item"><a class="nav-link" href="framework.html">Frameworks</a></li>
+          <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado principal -->
+  <section class="hero" data-aos="fade-down">
+    <div class="container">
+      <h1>Bienvenido a Mi Parcial II - Proyectos de Programación 2025</h1>
+      <p>
+        Esta es la página principal donde encontrarás la documentación, desarrollo y resultados del Parcial II,
+        correspondiente a la cátedra de <strong>Proyectos de Programación</strong> impartida por el Lic. <strong>Mynor Escobar</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Sección de tarjetas -->
+  <div class="container card-section">
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card info-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Aplicaciones Web</h5>
+            <p class="card-text">
+              Explora los fundamentos de las aplicaciones web modernas, su estructura y componentes esenciales para el desarrollo profesional.
+            </p>
+            <a href="aplicaciones_web.html" class="btn btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+        <div class="card info-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Frameworks</h5>
+            <p class="card-text">
+              Aprende sobre los frameworks más utilizados para optimizar el proceso de desarrollo de software y mejorar la productividad.
+            </p>
+            <a href="framework.html" class="btn btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card info-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Créditos</h5>
+            <p class="card-text">
+              Consulta la información del autor, la universidad y los agradecimientos correspondientes al desarrollo del proyecto.
+            </p>
+            <a href="creditos.html" class="btn btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      © 2025 Proyecto de Programación | Diseñado por <strong>Erick R. Cuzco Tunche</strong> |
+      <a href="creditos.html">Créditos</a>
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+    });
+  </script>
+</body>
+</html>
